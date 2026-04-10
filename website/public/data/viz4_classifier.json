@@ -1,0 +1,1 @@
+{"mean_accuracy": 0.4991, "std_accuracy": 0.0191, "scores": [0.4929, 0.5031, 0.5342, 0.4818, 0.4836], "n_samples": 5636, "n_pca_components": 50, "explained_variance": 0.9983, "note": "Random Forest on top 50 PCA components of full gene expression matrix"}
